@@ -175,15 +175,17 @@ a {
     z-index: 1;
 }
 
-.bento-card:hover {
-    transform: translateY(-2px);
-    border-color: var(--border-hover);
-    background: var(--bg-card-hover);
-    box-shadow: 0 18px 40px -15px rgba(0, 0, 0, 0.75);
-}
+@media (hover: hover) {
+    .bento-card:hover {
+        transform: translateY(-2px);
+        border-color: var(--border-hover);
+        background: var(--bg-card-hover);
+        box-shadow: 0 18px 40px -15px rgba(0, 0, 0, 0.75);
+    }
 
-.bento-card:hover::before {
-    opacity: 1;
+    .bento-card:hover::before {
+        opacity: 1;
+    }
 }
 
 .bento-content {
@@ -224,8 +226,10 @@ a {
 
 
 
-.bento-card:hover .avatar-wrapper {
-    transform: scale(1.03);
+@media (hover: hover) {
+    .bento-card:hover .avatar-wrapper {
+        transform: scale(1.03);
+    }
 }
 
 .avatar-img {
