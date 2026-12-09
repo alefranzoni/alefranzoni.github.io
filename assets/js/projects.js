@@ -8,11 +8,11 @@ const projects = [
         icon: "violet"
     },
     {
-        title: "Basecamp Booster+",
-        description: "Extensión para ampliar el límite de caracteres de los Boosts en Basecamp.",
-        tags: ["JavaScript", "Basecamp", "Browser Extension"],
-        github: "https://github.com/alefranzoni/basecamp-booster-plus",
-        demo: "https://chromewebstore.google.com/detail/basecamp-booster+/idbbpaggdcdhnkebeankodicmecjfkld",
+        title: "InstaShift",
+        description: "Cambia automáticamente entre los modos claro y oscuro de Instagram según los horarios que configures.",
+        tags: ["JavaScript", "Instagram", "Browser Extension"],
+        github: "https://github.com/alefranzoni/insta-shift",
+        demo: "https://chrome.google.com/webstore/detail/ehmmapbdmihjnbckiiioimodfkhhkdgj",
         icon: "amber"
     },
     {
